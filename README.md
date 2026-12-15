@@ -77,4 +77,4 @@ The steps below are complete; nothing else on this page needs to be run. Ask the
 
 ## Source and licence
 
-Malik-TV is based on [nodecast-tv](https://github.com/technomancer702/nodecast-tv) and is licensed under the GNU General Public License v3.0 (see `LICENSE`). The source code of this Mac application is `Malik-TV-source.zip`, next to the app files under **Releases > Latest**. The app includes FFmpeg (GPL, from the `ffmpeg-static` and `@ffprobe-installer/ffprobe` packages) and Electron.
+Malik-TV is a modified version of a free-software program (changed since November 2026) and is licensed under the GNU General Public License v3.0 (see `LICENSE`). The source code of this Mac application is `Malik-TV-source.zip`, next to the app files under **Releases > Latest**. The app includes FFmpeg (GPL, from the `ffmpeg-static` and `@ffprobe-installer/ffprobe` packages) and Electron.
