@@ -69,7 +69,7 @@ The steps below are complete; nothing else on this page needs to be run. Ask the
 
 - **One screen at a time.** The IPTV account plays on one device at once. If the TV is playing, the Mac cannot, and the reverse.
 - **Your data** (account, settings, favourites) is kept in `~/Library/Application Support/Malik-TV`, never inside the app.
-- **Malik-TV Kids** works straight away: the age checks for the family's films and series come inside the app. Titles the provider adds later show in Kids once a TMDB key is entered in Settings > Discover (TMDB).
+- **Home film rows and Malik-TV Kids** work straight away: a TMDB key comes inside the app, so Home shows trending and new films and series, and Kids checks the age of titles the provider adds later. A key typed in Settings > Discover (TMDB) is used instead of it.
 - **Kids time:** Settings > Malik-TV Kids has one switch, "Unlimited watching" (no daily limit and no bedtime).
 - **Update:** repeat the install; your settings are kept.
 - **Remove:** quit Malik-TV and move it from Applications to the Bin. To erase its data too, delete `~/Library/Application Support/Malik-TV`.
